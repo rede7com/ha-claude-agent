@@ -1,5 +1,5 @@
 name: "Claude Autonomous Agent"
-version: "0.1.0"
+version: "0.1.1"
 slug: "claude_agent"
 description: "Autonomous monitoring & automation agent for Home Assistant, powered by Claude (Anthropic)"
 url: "https://github.com/rede7com/ha-claude-agent"

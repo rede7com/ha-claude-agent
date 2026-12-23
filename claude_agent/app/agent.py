@@ -219,7 +219,7 @@ class Agent:
         for _ in range(6):  # hard cap on tool-use round-trips per batch
             response = self.anthropic.messages.create(
                 model=MODEL,
-                max_tokens=1024,
+                max_tokens=16000,  # inclui o raciocínio do modelo
                 system=SYSTEM_PROMPT,
                 tools=TOOLS,
                 messages=messages,
